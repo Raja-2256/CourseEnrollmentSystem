@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="student-dashboard.css" />
+</head>
+<body>
+  <h1>🎓 Student Dashboard</h1>
+  <p id="user-info"></p>
+
+  <section>
+    <h2>Available Courses</h2>
+    <input id="course-search" placeholder="Search courses..." oninput="renderCourseList()">
+    <ul id="course-list"></ul>
+  </section>
+
+  <section>
+    <h2>My Enrolled Courses</h2>
+    <button onclick="viewMyCourses()">View My Courses</button>
+    <ul id="my-courses"></ul>
+  </section>
+
+  <button id="logout-btn" onclick="logout()">Logout</button>
+
+  <script src="script.js"></script>
+  <script>
+    const role = localStorage.getItem('userRole');
+    if (!localStorage.getItem('userEmail') || role !== 'student') {
+      alert('Please login as student');
+      location.href = 'student-login.html';
+    } else {
+      document.getElementById('user-info').innerText =
+        `Logged in as ${localStorage.getItem('userEmail')}`;
+      loadAllCourses(); // populate course list
+    }
+  </script>
+</body>
+</html>

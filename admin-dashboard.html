@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8" /><title>Admin Dashboard</title><link rel="stylesheet" href="admin-dashboard.css"></head>
+<body>
+  <h1>Admin Dashboard</h1>
+  <p id="user-info"></p>
+
+  <section>
+    <h3>All Faculty</h3>
+    <ul id="faculty-list"></ul>
+  </section>
+
+  <section>
+    <h3>All Courses</h3>
+    <ul id="admin-courses"></ul>
+  </section>
+
+  <section>
+    <h3>Block / Unblock User</h3>
+    <input id="block-email" placeholder="user email">
+    <select id="block-role"><option value="student">Student</option><option value="faculty">Faculty</option></select>
+    <button onclick="blockUser()">Toggle Block</button>
+  </section>
+
+  <button onclick="logout()">Logout</button>
+  <script src="script.js"></script>
+  <script>
+    if (!localStorage.getItem('userEmail') || localStorage.getItem('userRole') !== 'admin') {
+      alert('Please login as admin');
+      location.href = 'admin-login.html';
+    } else {
+      document.getElementById('user-info').innerText = `Logged in as ${localStorage.getItem('userEmail')}`;
+      loadAdminData();
+    }
+  </script>
+</body>
+</html>

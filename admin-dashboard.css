@@ -1,0 +1,119 @@
+/* ---------- Global Layout ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e8f0fe;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Header ---------- */
+h1 {
+  background: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Logged User Info ---------- */
+#user-info {
+  text-align: center;
+  margin: 15px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+/* ---------- Section Boxes ---------- */
+section {
+  background: #ffffff;
+  width: 60%;
+  margin: 20px auto;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h3 {
+  margin-top: 0;
+  color: #0d6efd;
+  border-bottom: 2px solid #0d6efd;
+  padding-bottom: 8px;
+}
+
+/* ---------- List Items ---------- */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f4f8ff;
+  border-left: 5px solid #0d6efd;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* ---------- Inputs & Select ---------- */
+input,
+select {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  display: block;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0b5ed7;
+  transform: scale(1.03);
+}
+
+/* ---------- Logout Button ---------- */
+button[onclick="logout()"] {
+  display: block;
+  margin: 35px auto;
+  background: #dc3545;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button[onclick="logout()"]:hover {
+  background: #bb2d3b;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  section {
+    width: 90%;
+  }
+
+  input, select {
+    width: 100%;
+  }
+}

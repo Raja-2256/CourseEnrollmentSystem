@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Login - Course Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="page-header">
+    <h1>Faculty Login</h1>
+  </header>
+
+  <!-- Login Form -->
+  <div class="container">
+    <h2>Faculty Portal 👩‍🏫</h2>
+    <p class="subtitle">Access your teaching dashboard securely</p>
+
+    <label for="faculty-email">Email:</label>
+    <input type="email" id="faculty-email" placeholder="Enter your email" required>
+
+    <label for="faculty-password">Password:</label>
+    <input type="password" id="faculty-password" placeholder="Enter your password" required>
+
+    <!-- Login Button -->
+    <button onclick="facultylogin()">Login</button>
+
+    <!-- Go Home Button -->
+    <button class="home-btn" onclick="window.location.href='home.html'">🏠 Go Home</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Online Course Portal
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

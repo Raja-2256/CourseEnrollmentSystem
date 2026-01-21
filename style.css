@@ -1,0 +1,300 @@
+/* ---------- GLOBAL LAYOUT ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  text-align: center;
+  background: #1976d2;
+  color: white;
+  padding: 18px 0;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  margin-top: auto;
+  text-align: center;
+  background: #1565c0;
+  color: white;
+  padding: 10px;
+  font-size: 0.9em;
+  letter-spacing: 0.3px;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  text-align: center;
+  margin: 40px auto;
+  background: white;
+  border-radius: 15px;
+  width: 420px;
+  padding: 40px 30px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+/* ---------- HEADINGS ---------- */
+h1, h2, h3 {
+  color: #0d47a1;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+p {
+  margin: 8px 0;
+  color: #444;
+  line-height: 1.5em;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+  background: #1976d2;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  margin: 10px;
+  width: 85%;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
+
+/* ---------- HOME PAGE ---------- */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.buttons button {
+  width: 200px;
+  height: 55px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+/* ---------- INPUT FIELDS ---------- */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"] {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.5);
+}
+
+/* ---------- RADIO BUTTONS ---------- */
+.radio-group {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+input[type="radio"] {
+  margin: 5px;
+  accent-color: #1976d2;
+}
+
+label {
+  font-size: 1em;
+  margin-right: 10px;
+}
+
+/* ---------- COURSE LIST ---------- */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+ul li {
+  background: #f9f9f9;
+  margin: 8px auto;
+  padding: 12px;
+  border-radius: 10px;
+  width: 85%;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+ul li strong {
+  color: #0d47a1;
+}
+
+/* ---------- SEARCH BAR ---------- */
+#course-search {
+  display: block;
+  margin: 15px auto;
+  padding: 10px;
+  width: 85%;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+/* ---------- LOGOUT BUTTON ---------- */
+.logout-btn {
+  background: #d32f2f;
+}
+
+.logout-btn:hover {
+  background: #b71c1c;
+}
+
+/* ---------- ADMIN & FACULTY TABLES ---------- */
+.table {
+  margin: 20px auto;
+  width: 90%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.table th {
+  background: #1976d2;
+  color: white;
+}
+
+.table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  button {
+    width: 90%;
+  }
+
+  ul li {
+    width: 90%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* Background Gradient */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #d7ebff, #b3d4ff);
+  margin: 0;
+  height: 100vh;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 26px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Center Login Box */
+.login-box {
+  width: 350px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: center;
+  margin: 80px auto;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #0d47a1;
+}
+
+/* Input Styles */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* Button Styles */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0d47a1;
+}
+
+.home-btn {
+  background-color: #1565c0;
+}
+
+.home-btn:hover {
+  background-color: #0b3d91;
+}
+
